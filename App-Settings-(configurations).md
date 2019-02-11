@@ -1,3 +1,5 @@
+appsettings.json File:
+
 ```json
 {
   "Nx595e": {
