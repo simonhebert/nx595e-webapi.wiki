@@ -1,3 +1,4 @@
+```json
 {
    "armType":"off",
    "isSystemReady":true,
@@ -59,3 +60,4 @@
       }
    ]
 }
+```
