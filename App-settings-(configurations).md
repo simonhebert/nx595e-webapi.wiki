@@ -20,8 +20,8 @@
   }
 }
 ```
-Nx595e:Host: IP Address of the "NX-595E Secure Network" Web Interface
-Nx595e:LoginName: A valid user name in the system (text)
-Nx595e:Password: The password for the user access code (number)
+**Nx595e:_Host_:** The IP Address of the "NX-595E Secure Network" Web Interface.
+**Nx595e:_LoginName_:** A valid user name in the system (text).
+**Nx595e:_Password_:** The password for the user access code (number).
 
-Kestrel:EndPoints:Http:Url: IP address and port the Web API listen to (* for the default IP and 595 is the prefered port)
+**Kestrel:EndPoints:Http:_Url_:** IP address and port the Web API listen to (* for the default IP and 595 is the prefered port).
